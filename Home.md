@@ -1,7 +1,14 @@
-
-{
+{| style="background:yellow; color:green"
 |- 
-| WSDL
-|- 
-| http://localhost:8080/endpoints/endpoints?WSDL
+| abc
+| def
+| ghi
+|- style="background:red; color:white"
+| jkl
+| mno
+| pqr
+|-
+| stu
+| style="background:silver" | vwx
+| yz
 |}
