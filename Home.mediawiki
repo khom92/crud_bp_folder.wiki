@@ -1,10 +1,10 @@
-{| style="background:yellow; color:green"
+{| 
 |- 
-| abc
+| WSDL
 | def
 | ghi
-|- style="background:red; color:white"
-| jkl
+|- 
+| http://localhost:8080/endpoints/endpoints?WSDL
 | mno
 | pqr
 |-
