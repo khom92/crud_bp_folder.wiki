@@ -1,14 +1,6 @@
 {| 
 |- 
 | WSDL
-| def
-| ghi
 |- 
 | http://localhost:8080/endpoints/endpoints?WSDL
-| mno
-| pqr
-|-
-| stu
-| style="background:silver" | vwx
-| yz
 |}
